@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Computer Science Learning Hub</h1>
+        <p>Explore the fundamentals of computer science</p>
+    </header>
+    
+    <nav>
+        <a href="#programming" class="nav-link">Programming</a>
+        <a href="#algorithms" class="nav-link">Algorithms</a>
+        <a href="#data-structures" class="nav-link">Data Structures</a>
+        <a href="#networking" class="nav-link">Networking</a>
+        <a href="#about" class="nav-link">About</a>
+    </nav>
+    
+    <!-- Coming Soon Modal -->
+    <div id="comingSoonModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Coming Soon</h2>
+            <p>This section is currently under development. Please check back later!</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <section class="hero">
+            <h2>Welcome to the World of Computer Science</h2>
+            <p>Computer science is the study of computers and computational systems. Unlike electrical and computer engineers, computer scientists deal mostly with software and software systems; this includes their theory, design, development, and application.</p>
+        </section>
+        
+        <div class="card-container">
+            <div class="card">
+                <h3>Programming Languages</h3>
+                <p>Learn about different programming paradigms and languages like Python, Java, C++, and JavaScript. Understand their strengths and use cases.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Algorithms</h3>
+                <p>Discover how algorithms form the basis of problem-solving in computer science. Study sorting, searching, and optimization algorithms.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Data Structures</h3>
+                <p>Explore how data can be organized and stored efficiently using arrays, linked lists, trees, graphs, and hash tables.</p>
+            </div>
+        </div>
+        
+        <section class="interactive-section">
+            <h2>Binary Converter</h2>
+            <div class="binary-converter">
+                <input type="number" id="decimalInput" placeholder="Enter a decimal number">
+                <button onclick="convertToBinary()">Convert to Binary</button>
+                <div id="binaryResult"></div>
+            </div>
+        </section>
+        
+        <section class="interactive-section">
+            <h2>Sorting Algorithm Visualizer</h2>
+            <div style="text-align: center;">
+                <button onclick="generateArray()" style="margin: 10px; padding: 10px 20px; background-color: #4a69bd; color: white; border: none; border-radius: 4px; cursor: pointer;">Generate New Array</button>
+                <button onclick="bubbleSort()" style="margin: 10px; padding: 10px 20px; background-color: #4a69bd; color: white; border: none; border-radius: 4px; cursor: pointer;">Bubble Sort</button>
+            </div>
+            <div id="array-container" style="display: flex; justify-content: center; align-items: flex-end; height: 200px; margin-top: 20px; gap: 2px;"></div>
+        </section>
+        
+        <!-- Placeholder sections for navigation -->
+        <section id="programming" class="interactive-section" style="display: none;">
+            <h2>Programming</h2>
+            <p>This section will contain programming content.</p>
+        </section>
+        
+        <section id="algorithms" class="interactive-section" style="display: none;">
+            <h2>Algorithms</h2>
+            <p>This section will contain algorithms content.</p>
+        </section>
+        
+        <section id="data-structures" class="interactive-section" style="display: none;">
+            <h2>Data Structures</h2>
+            <p>This section will contain data structures content.</p>
+        </section>
+        
+        <section id="networking" class="interactive-section" style="display: none;">
+            <h2>Networking</h2>
+            <p>This section will contain networking content.</p>
+        </section>
+        
+        <section id="about" class="interactive-section" style="display: none;">
+            <h2>About</h2>
+            <p>This section will contain about information.</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Computer Science Learning Hub &copy; 2023 | Connect with the fundamentals of CS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
